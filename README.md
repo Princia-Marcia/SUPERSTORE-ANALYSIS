@@ -1,5 +1,6 @@
 # 📊 Analyse des Performances Commerciales — Superstore
 Analyse statistique non paramétrique des interactions entre produits, performances régionales et marges pour optimiser la stratégie commerciale.
+Source du dataset : https://www.kaggle.com/datasets/vivek468/superstore-dataset-final/data
 
 ## 🎯 Objectif
 
